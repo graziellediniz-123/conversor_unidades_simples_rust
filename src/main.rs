@@ -2,7 +2,7 @@
 //
 // devo pesquisar como fazer tratamento de erros mais personalizados
 use std::io::{self, Write};
-
+modificando algo
 struct Celsius(f32);
 struct Fahrenheit(f32);
 struct Kelvin(f32);
